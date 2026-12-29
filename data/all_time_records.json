@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T19:34:39+00:00",
+  "generatedAt": "2026-12-29T00:10:31+00:00",
   "timezoneOffsetHours": 9,
-  "sourceFileCount": 136,
+  "sourceFileCount": 137,
   "sourceDates": [
     "2026-08-10",
     "2026-08-11",
@@ -138,7 +138,8 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
   ],
   "topCount": 5,
   "records": {
@@ -152,11 +153,11 @@
     },
     "outdoorTemperatureMin": {
       "rank": 1,
-      "value": -1.0,
-      "observedAt": "2026-12-27T23:59:51+09:00",
+      "value": -2.8,
+      "observedAt": "2026-12-28T06:28:51+09:00",
       "startLocal": null,
       "endLocal": null,
-      "sourceDate": "2026-12-27"
+      "sourceDate": "2026-12-28"
     },
     "rain1hMax": {
       "rank": 1,
@@ -264,6 +265,14 @@
       "rankings": [
         {
           "rank": 1,
+          "value": -2.8,
+          "observedAt": "2026-12-28T06:28:51+09:00",
+          "startLocal": null,
+          "endLocal": null,
+          "sourceDate": "2026-12-28"
+        },
+        {
+          "rank": 2,
           "value": -1.0,
           "observedAt": "2026-12-27T23:59:51+09:00",
           "startLocal": null,
@@ -271,7 +280,7 @@
           "sourceDate": "2026-12-27"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "value": 0.8,
           "observedAt": "2026-12-26T23:58:53+09:00",
           "startLocal": null,
@@ -279,7 +288,7 @@
           "sourceDate": "2026-12-26"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "value": 1.4,
           "observedAt": "2026-11-26T06:43:42+09:00",
           "startLocal": null,
@@ -287,20 +296,12 @@
           "sourceDate": "2026-11-26"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "value": 1.5,
           "observedAt": "2026-11-22T06:52:21+09:00",
           "startLocal": null,
           "endLocal": null,
           "sourceDate": "2026-11-22"
-        },
-        {
-          "rank": 5,
-          "value": 1.5,
-          "observedAt": "2026-11-23T06:36:19+09:00",
-          "startLocal": null,
-          "endLocal": null,
-          "sourceDate": "2026-11-23"
         }
       ]
     },
